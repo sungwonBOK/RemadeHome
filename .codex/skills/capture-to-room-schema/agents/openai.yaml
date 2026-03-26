@@ -1,0 +1,4 @@
+interface:
+  display_name: "Capture To Room Schema"
+  short_description: "Normalize room capture data for RemadeHome"
+  default_prompt: "Use $capture-to-room-schema to normalize photo, RoomPlan, or ARCore capture into the RemadeHome room JSON schema."

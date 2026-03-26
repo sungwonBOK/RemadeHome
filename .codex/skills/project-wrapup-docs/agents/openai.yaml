@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Wrap-Up Docs"
+  short_description: "Update RemadeHome progress and docs at the end of work."
+  default_prompt: "Summarize completed work and update progress.md, README.md, and other project docs as needed."

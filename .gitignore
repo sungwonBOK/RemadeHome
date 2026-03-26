@@ -1,0 +1,56 @@
+# dependencies
+node_modules/
+apps/*/node_modules/
+packages/*/node_modules/
+
+# build / cache
+.expo/
+.expo-shared/
+.turbo/
+dist/
+build/
+web-build/
+coverage/
+.metro-health-check*
+.kotlin/
+
+# TypeScript
+*.tsbuildinfo
+expo-env.d.ts
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+!.env.*.example
+
+# mobile signing / secret files
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+google-services.json
+GoogleService-Info.plist
+
+# Expo generated native folders
+apps/mobile/android/
+apps/mobile/ios/
+
+# Supabase local temp
+supabase/.temp/
+
+# logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,16 @@
+{
+  "name": "remadehome",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run mobile",
+    "mobile": "npm run start --workspace @remadehome/mobile",
+    "android": "npm run android --workspace @remadehome/mobile",
+    "ios": "npm run ios --workspace @remadehome/mobile",
+    "web": "npm run web --workspace @remadehome/mobile",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}
